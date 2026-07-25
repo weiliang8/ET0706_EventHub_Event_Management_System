@@ -34,5 +34,8 @@ Built with **JavaFX** and powered by an **SQL database**, EventHub securely stor
 * **JavaMail API** for email notifications
 * **iTextPDF** for PDF generation
 * **Object-Oriented Programming (OOP)** design for modularity and maintainability
-<img width="1847" height="1048" alt="image" src="https://github.com/user-attachments/assets/1528c462-3252-4caa-9263-65f51d5bf5a6" />
+<img width="1913" height="1075" alt="image" src="https://github.com/user-attachments/assets/3965467a-b4c8-4ac5-a26d-0fec421e5193" />
+
+<img width="1738" height="776" alt="image" src="https://github.com/user-attachments/assets/cb77c651-348f-4f88-bc47-0a2c9b353153" />
+
 
