@@ -1,4 +1,3 @@
-# EventHub-Event-Management-System
 # EventHub – Event Management System
 
 **EventHub** is a JavaFX-based event management application developed using **Object-Oriented Programming (OOP)** principles. It provides a user-friendly, all-in-one platform for event organizers to create, manage, and promote events while enabling users to discover and register for events that match their age group and interests.
@@ -35,3 +34,5 @@ Built with **JavaFX** and powered by an **SQL database**, EventHub securely stor
 * **JavaMail API** for email notifications
 * **iTextPDF** for PDF generation
 * **Object-Oriented Programming (OOP)** design for modularity and maintainability
+<img width="1847" height="1048" alt="image" src="https://github.com/user-attachments/assets/1528c462-3252-4caa-9263-65f51d5bf5a6" />
+
