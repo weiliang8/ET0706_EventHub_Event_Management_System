@@ -1,3 +1,6 @@
+
+Developed for **ET0706: Object Oriented Programming** , Singapore Polytechnic.
+
 # EventHub – Event Management System
 
 **EventHub** is a JavaFX-based event management application developed using **Object-Oriented Programming (OOP)** principles. It provides a user-friendly, all-in-one platform for event organizers to create, manage, and promote events while enabling users to discover and register for events that match their age group and interests.
