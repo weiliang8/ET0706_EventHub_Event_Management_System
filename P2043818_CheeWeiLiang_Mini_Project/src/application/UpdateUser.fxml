@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.UpdateUserController">
+   <children>
+      <ImageView fitHeight="85.0" fitWidth="600.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/top%20logo_v2.png" />
+         </image>
+      </ImageView>
+      <TextField fx:id="txtUsername" layoutX="224.0" layoutY="143.0" promptText="Username" />
+      <PasswordField fx:id="txtPassword" layoutX="223.0" layoutY="181.0" promptText="Password" />
+      <TextField fx:id="txtEmail" layoutX="225.0" layoutY="214.0" promptText="Email" />
+      <Button fx:id="btnUpdate" layoutX="296.0" layoutY="360.0" mnemonicParsing="false" onAction="#onUpdateClicked" style="-fx-background-color: #333366;" text="Update" textFill="WHITE" />
+      <Button fx:id="btnBack" layoutX="244.0" layoutY="360.0" mnemonicParsing="false" onAction="#onBackClicked" style="-fx-background-color: #333366;" text="Back" textFill="WHITE" />
+      <Text fx:id="labelUsernameType" layoutX="22.0" layoutY="70.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sample (Type)," wrappingWidth="232.2158203125">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <Text fx:id="labelUsernameType1" fill="#333366" layoutX="169.0" layoutY="119.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Update Personal Information" underline="true" wrappingWidth="301.2158203125">
+         <font>
+            <Font name="Nirmala UI Bold" size="18.0" />
+         </font>
+      </Text>
+      <ImageView fitHeight="16.0" fitWidth="16.0" layoutX="4.0" layoutY="57.0">
+         <image>
+            <Image url="@../img/userlogo.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="27.0" fitWidth="27.0" layoutX="142.0" layoutY="99.0">
+         <image>
+            <Image url="@../img/edit.png" />
+         </image>
+      </ImageView>
+      <Text fx:id="labelerror" fill="RED" layoutX="215.0" layoutY="341.0" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="166.39997100830078" />
+      <Slider fx:id="sliderSignupAge" layoutX="231.0" layoutY="302.0" min="12.0" />
+      <TextField fx:id="txtResidentialArea" layoutX="226.0" layoutY="251.0" promptText="Residential Area" />
+      <Text fx:id="labelAge" fill="#9a9a9a" layoutX="251.0" layoutY="297.0" strokeType="OUTSIDE" strokeWidth="0.0" text="12" />
+      <Text fill="#9a9a9a" layoutX="225.0" layoutY="296.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Age:" />
+   </children>
+</AnchorPane>

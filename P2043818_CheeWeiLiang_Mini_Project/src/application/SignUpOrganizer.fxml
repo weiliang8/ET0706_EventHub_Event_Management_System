@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.SignupOrganizerController">
+   <left>
+      <AnchorPane prefHeight="400.0" prefWidth="230.0" BorderPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="400.0" fitWidth="230.0">
+               <image>
+                  <Image url="@../img/mainlogo.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </left>
+   <right>
+      <AnchorPane prefHeight="400.0" prefWidth="277.0" BorderPane.alignment="CENTER">
+         <children>
+            <TextField fx:id="txtSignupUsername" layoutX="60.0" layoutY="127.0" promptText="Username" />
+            <Text fill="#333366" layoutX="78.0" layoutY="91.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sign Up">
+               <font>
+                  <Font name="System Bold" size="30.0" />
+               </font>
+            </Text>
+            <Button fx:id="btnSignup" layoutX="102.0" layoutY="258.0" mnemonicParsing="false" onAction="#onSignupClicked" style="-fx-background-color: #333366;" text="Sign Up (Organizer)" textFill="WHITE" />
+            <PasswordField fx:id="txtSignupPassword" layoutX="59.0" layoutY="165.0" promptText="Password" />
+            <TextField fx:id="txtSignupEmail" layoutX="61.0" layoutY="198.0" promptText="Email" />
+            <Button fx:id="btnBack" layoutX="50.0" layoutY="258.0" mnemonicParsing="false" onAction="#onBackClicked" style="-fx-background-color: #333366;" text="Back" textFill="WHITE" />
+            <Text fx:id="labelerror" fill="RED" layoutX="50.0" layoutY="243.0" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="166.39997100830078" />
+            <ImageView fitHeight="34.0" fitWidth="37.0" layoutX="37.0" layoutY="62.0">
+               <image>
+                  <Image url="@../img/signup.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </right>
+</BorderPane>

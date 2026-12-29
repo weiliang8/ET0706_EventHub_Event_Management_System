@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.UpdateEventController">
+   <children>
+      <ImageView fitHeight="85.0" fitWidth="600.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/top%20logo_v2.png" />
+         </image>
+      </ImageView>
+      <Text fx:id="labelUsernameType" layoutX="24.0" layoutY="75.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sample (Type)," wrappingWidth="232.2158203125">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <Button fx:id="btnBack" layoutX="208.0" layoutY="339.0" mnemonicParsing="false" onAction="#onBackClicked" prefHeight="26.0" prefWidth="78.0" style="-fx-background-color: #333366;" text="Back" textFill="WHITE" />
+      <ComboBox fx:id="combobxType" layoutX="386.0" layoutY="135.0" prefWidth="150.0" promptText="type" />
+      <Text fx:id="labelUsernameType1" fill="#333366" layoutX="91.0" layoutY="111.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Update Event" underline="true" wrappingWidth="232.2158203125">
+         <font>
+            <Font name="Nirmala UI Bold" size="18.0" />
+         </font>
+      </Text>
+      <Text fx:id="labelPrice2" layoutX="138.0" layoutY="231.0" strokeType="OUTSIDE" strokeWidth="0.0" text="\$" wrappingWidth="9.01580810546875">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <Text fx:id="labelName" layoutX="62.0" layoutY="153.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Name:" wrappingWidth="46.61578369140625">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <Text fx:id="labelVenue" layoutX="57.0" layoutY="192.0" strokeType="OUTSIDE" strokeWidth="0.0" text=" Venue:" wrappingWidth="46.61578369140625">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <Text fx:id="labelType" layoutX="335.0" layoutY="153.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Type:" wrappingWidth="39.415771484375">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <Text fx:id="labelPrice" layoutX="62.0" layoutY="232.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Price:" wrappingWidth="39.415771484375">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <Text fx:id="labelAge" layoutX="62.0" layoutY="266.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Age:" wrappingWidth="39.415771484375">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <Text fx:id="labelAge2" layoutX="199.0" layoutY="265.0" strokeType="OUTSIDE" strokeWidth="0.0" text="to" wrappingWidth="16.2158203125">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <Button fx:id="btnCreate" layoutX="300.0" layoutY="339.0" mnemonicParsing="false" onAction="#onCreateclicked" prefHeight="26.0" prefWidth="78.0" style="-fx-background-color: #333366;" text="Update" textFill="WHITE" />
+      <DatePicker fx:id="datepicker" layoutX="387.0" layoutY="174.0" prefHeight="26.0" prefWidth="150.0" />
+      <Text fx:id="labelDate" layoutX="335.0" layoutY="192.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Date:" wrappingWidth="39.415771484375">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtName" layoutX="132.0" layoutY="135.0" promptText="name" />
+      <TextField fx:id="txtVenue" layoutX="132.0" layoutY="173.0" promptText="venue" />
+      <TextField fx:id="txtPrice" layoutX="154.0" layoutY="212.0" prefHeight="26.0" prefWidth="129.0" promptText="price" />
+      <TextField fx:id="txtAgeMin" accessibleText="Set 0 if not applicable" layoutX="132.0" layoutY="246.0" prefHeight="27.0" prefWidth="47.0" promptText="min" />
+      <TextField fx:id="txtAgeMax" accessibleHelp="help" accessibleText="Set 0 if not applicable" layoutX="235.0" layoutY="246.0" prefHeight="27.0" prefWidth="47.0" promptText="max" />
+      <Text fx:id="labelTlabelime" layoutX="335.0" layoutY="231.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Time:" wrappingWidth="39.415771484375">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <Text fx:id="labelTime2" layoutX="466.0" layoutY="231.0" strokeType="OUTSIDE" strokeWidth="0.0" text="to" wrappingWidth="16.2158203125">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtTimeStart1" layoutX="387.0" layoutY="212.0" prefHeight="27.0" prefWidth="36.0" promptText="HH" />
+      <Text fx:id="lblError" fill="RED" layoutX="140.0" layoutY="308.0" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="320.3830966949463" />
+      <Text fx:id="labelTime2" layoutX="421.0" layoutY="231.0" strokeType="OUTSIDE" strokeWidth="0.0" text=":" textAlignment="CENTER" wrappingWidth="9.01580810546875">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtTimeStart2" layoutX="429.0" layoutY="212.0" prefHeight="27.0" prefWidth="36.0" promptText="MM" />
+      <TextField fx:id="txtTimeEnd1" layoutX="481.0" layoutY="212.0" prefHeight="27.0" prefWidth="36.0" promptText="HH" />
+      <Text fx:id="labelTime3" layoutX="516.0" layoutY="231.0" strokeType="OUTSIDE" strokeWidth="0.0" text=":" textAlignment="CENTER" wrappingWidth="9.01580810546875">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtTimeEnd2" layoutX="524.0" layoutY="212.0" prefHeight="27.0" prefWidth="36.0" promptText="MM" />
+      <ImageView fitHeight="16.0" fitWidth="16.0" layoutX="6.0" layoutY="62.0">
+         <image>
+            <Image url="@../img/userlogo.png" />
+         </image>
+      </ImageView>
+      <Text fx:id="labelSlot" layoutX="335.0" layoutY="265.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Slots:" wrappingWidth="39.415771484375">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtSlot" layoutX="387.0" layoutY="247.0" prefHeight="27.0" prefWidth="47.0" promptText="slot" />
+      <Text fx:id="labelstoreid" layoutX="438.0" layoutY="344.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="121.01580810546875">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <Text fx:id="labelstorename" layoutX="438.0" layoutY="381.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="121.01580810546875">
+         <font>
+            <Font name="Nirmala UI" size="14.0" />
+         </font>
+      </Text>
+      <ImageView fitHeight="27.0" fitWidth="27.0" layoutX="62.0" layoutY="91.0">
+         <image>
+            <Image url="@../img/edit.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>
