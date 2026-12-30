@@ -1,5 +1,5 @@
 
-Developed for **ET0706: Object Oriented Programming** , Singapore Polytechnic.
+Developed for **ET0706: Object Oriented Programming**, AY2022/2023 Semester 2, Singapore Polytechnic.
 
 # EventHub – Event Management System
 
